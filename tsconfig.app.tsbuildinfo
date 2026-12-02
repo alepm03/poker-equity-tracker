@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/advisor.test.ts","./src/advisor.ts","./src/cards.ts","./src/equity.test.ts","./src/equity.ts","./src/evaluator.test.ts","./src/evaluator.ts","./src/main.tsx","./src/match.test.ts","./src/match.ts","./src/types.ts"],"version":"5.9.3"}
